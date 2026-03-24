@@ -1,0 +1,47 @@
+# server
+server:
+  appName: "GoAI"
+  host: "0.0.0.0"
+  port: 9090
+
+# myemail
+email:
+  alias:
+  host: smtp.163.com
+  port: 465
+  email:
+  authcode: ""
+
+# mysql
+datasource:
+  host: 127.0.0.1
+  port: 3306
+  username: root
+  password:
+  database: "GoAI"
+  charset: "utf8mb4"
+  parseTime: true
+  loc: Asia/Shanghai
+
+# myredis
+redis:
+  host: "127.0.0.1"
+  port: 6379
+  password: ""
+  db: 0
+  expire: 24h   # s m h d
+
+# jwt
+jwt:
+  expire_duration: 8760
+  issuer: ""
+  subject: "GoAI"
+  key: "GoAI-v1"
+
+# rabbitmqConfig
+rabbitmq:
+  host: "127.0.0.1"
+  port: 5672
+  username: "root"
+  password: ""
+  vhost: "/"
